@@ -77,11 +77,11 @@ Everywhere else just `#include "blaze.h"`.
 
 Other options:
 ```bash
-git clone https://github.com/<your-org>/blaze.git
+git clone https://github.com/BenGrenier8/blaze.git
 # or as a submodule
-git submodule add https://github.com/<your-org>/blaze.git third_party/blaze
+git submodule add https://github.com/BenGrenier8/blaze.git third_party/blaze
 # or fetch the header only
-curl -LO https://github.com/<your-org>/blaze/releases/latest/download/blaze.h
+curl -LO https://github.com/BenGrenier8/blaze/releases/latest/download/blaze.h
 ```
 
 ## Usage
@@ -118,3 +118,7 @@ make bench    # Blaze vs Snappy benchmark: ./blaze-bench file1 file2 ...
 ## License
 
 MIT — see [LICENSE](LICENSE).
+
+## Copyright
+
+Blaze is developed by Ben Grenier. All Rights Reserved 2026.
