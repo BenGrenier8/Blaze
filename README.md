@@ -3,7 +3,7 @@
 **Ultra-fast lossless compression in one C99 header.** Blaze restores data at **~2,073 MB/s on a single core** - **1.23× faster than Google Snappy 1.2.1** - while still saving **56.53%** of the space (Snappy: 52.91%).
 
 - **Faster restore than Snappy on all 30 of 30 test files**
-- **One file, zero dependencies** — drop `blaze.h` into any C or C++ project
+- **One file, zero dependencies** - drop `blaze.h` into any C or C++ project
 - **Tiny memory** - 32 KB compression table that stays in L1 cache, no heap allocation inside the codec
 - **Safe restore** - decoding never reads or writes outside the buffers you give it, and malformed or truncated input returns an error
 - Builds with gcc, clang and MSVC on Linux, macOS and Windows
@@ -19,7 +19,7 @@ Measured natively against **Google Snappy 1.2.1** on the same 30 files (4.93 MB 
 | **Blaze** | **56.53%** | **2,143,717 B** | **2,073 MB/s** | 627 MB/s |
 | Snappy 1.2.1 | 52.91% | 2,322,058 B | 1,691 MB/s | 730 MB/s |
 
-**Restore speed is where Blaze wins every time: faster than Snappy on 30 of 30 files, 1.23× overall.** Blaze also stores the full set in 178 KB (7.7%) less space, with its largest gains on program binaries, JSON and structured data. Snappy compresses about 14% faster and produces smaller output on 21 of the 30 files, mostly small text files — Blaze is tuned to make reads fast.
+**Restore speed is where Blaze wins every time: faster than Snappy on 30 of 30 files, 1.23× overall.** Blaze also stores the full set in 178 KB (7.7%) less space, with its largest gains on program binaries, JSON and structured data. Snappy compresses about 14% faster and produces smaller output on 21 of the 30 files, mostly small text files - Blaze is tuned to make reads fast.
 
 Speeds depend on your CPU and compiler; rerun on your own machine with `make bench` (needs libsnappy). Raw numbers: [`bench/results.json`](bench/results.json).
 
