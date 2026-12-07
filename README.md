@@ -1,12 +1,12 @@
 # Blaze
 
-**Ultra-fast lossless compression in one C99 header.** Blaze restores data at **~2,073 MB/s on a single core** — **1.23× faster than Google Snappy 1.2.1** — while still saving **56.53%** of the space (Snappy: 52.91%).
+**Ultra-fast lossless compression in one C99 header.** Blaze restores data at **~2,073 MB/s on a single core** - **1.23× faster than Google Snappy 1.2.1** - while still saving **56.53%** of the space (Snappy: 52.91%).
 
-- ⚡ **Faster restore than Snappy on all 30 of 30 test files**
-- 📦 **One file, zero dependencies** — drop `blaze.h` into any C or C++ project
-- 🧠 **Tiny memory** — 32 KB compression table that stays in L1 cache, no heap allocation inside the codec
-- 🔒 **Safe restore** — decoding never reads or writes outside the buffers you give it, and malformed or truncated input returns an error
-- 🖥️ Builds with gcc, clang and MSVC on Linux, macOS and Windows
+- **Faster restore than Snappy on all 30 of 30 test files**
+- **One file, zero dependencies** — drop `blaze.h` into any C or C++ project
+- **Tiny memory** - 32 KB compression table that stays in L1 cache, no heap allocation inside the codec
+- **Safe restore** - decoding never reads or writes outside the buffers you give it, and malformed or truncated input returns an error
+- Builds with gcc, clang and MSVC on Linux, macOS and Windows
 
 Built for places where read speed is everything: RPC payloads, message queues, caches, logs and telemetry, game assets and embedded devices.
 
