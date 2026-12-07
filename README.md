@@ -62,7 +62,7 @@ Speeds depend on your CPU and compiler; rerun on your own machine with `make ben
 
 ## Install
 
-Blaze is a single header — there is nothing to build or link.
+Blaze is a single header - there is nothing to build or link.
 
 1. Download `blaze.h` from the [latest release](../../releases/latest) (or clone this repo).
 2. Copy it into your project.
@@ -117,7 +117,7 @@ make bench    # Blaze vs Snappy benchmark: ./blaze-bench file1 file2 ...
 
 ## License
 
-MIT — see [LICENSE](LICENSE).
+MIT - see [LICENSE](LICENSE).
 
 ## Copyright
 
