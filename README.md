@@ -115,6 +115,25 @@ make bench    # Blaze vs Snappy benchmark: ./blaze-bench file1 file2 ...
 
 `"BLZE"` · version `01` · varint original size · byte-aligned LZ tokens (3-bit literal count, repeat-offset flag, 4-bit match length, varint extensions). 2 MB match window, greedy single-probe matching with skip acceleration on incompressible data.
 
+## Format Specification
+
+Blaze uses a compact, byte-aligned LZ compression format designed for high-speed, lossless decompression.
+
+The detailed binary format specification covers:
+
+- Stream header and version information
+- Token structure and bit layout
+- Literal counts and match lengths
+- Offset encoding and repeat offsets
+- Variable-length integer encoding
+- End-of-stream handling
+- Worked decoding examples
+
+The specification is intended to help developers understand the Blaze format and implement independent, compatible encoders and decoders.
+
+**[Read the Blaze Format Specification (FORMAT.md)](https://github.com/BenGrenier8/Blaze/blob/main/FORMAT.md)**
+
+
 ## License
 
 MIT - see [LICENSE](LICENSE).
